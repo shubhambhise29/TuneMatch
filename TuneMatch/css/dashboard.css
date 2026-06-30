@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background: #050816;
+    color: white;
+    font-family: Segoe UI, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+
+    padding: 20px 50px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.logo {
+
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.back-btn {
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #2563eb;
+
+    padding: 10px 20px;
+
+    border-radius: 10px;
+}
+
+/* DASHBOARD */
+
+.dashboard-container {
+
+    display: grid;
+
+    grid-template-columns: 3fr 1fr;
+
+    gap: 30px;
+
+    padding: 40px;
+}
+
+/* CURRENT SONG */
+
+.current-song-card {
+
+    display: flex;
+
+    gap: 25px;
+
+    background: #0f172a;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    margin-bottom: 40px;
+}
+
+.album-cover {
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    flex-shrink: 0;
+}
+
+.album-cover img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .4s ease;
+}
+
+.current-song-card:hover .album-cover img {
+
+    transform: scale(1.05);
+}
+
+.song-info h1 {
+
+    font-size: 2.5rem;
+}
+
+.song-info h4 {
+
+    color: #b9bfd0;
+
+    margin-top: 10px;
+}
+
+.song-meta {
+
+    margin-top: 20px;
+
+    display: flex;
+    gap: 15px;
+}
+
+.song-meta span {
+
+    background: #1e293b;
+
+    padding: 8px 14px;
+
+    border-radius: 50px;
+}
+
+/* GENRES */
+
+.genre-tags {
+
+    margin-top: 20px;
+}
+
+.genre-tags span {
+
+    background: #2563eb;
+
+    padding: 8px 14px;
+
+    border-radius: 50px;
+
+    margin-right: 10px;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+
+    margin-bottom: 20px;
+}
+
+/* SONGS */
+
+.songs-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 50px;
+}
+
+.song-card {
+
+    background: #0f172a;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    transition: .3s;
+}
+
+.song-card:hover {
+
+    transform: translateY(-5px);
+}
+
+/* ARTISTS */
+
+.artists-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 50px;
+}
+
+.artist-card {
+
+    background: #0f172a;
+
+    padding: 25px;
+
+    text-align: center;
+
+    border-radius: 15px;
+}
+
+/* RELATED GENRES */
+
+.genres {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+.genres span {
+
+    background: #2563eb;
+
+    padding: 10px 18px;
+
+    border-radius: 50px;
+}
+
+/* SIDEBAR */
+
+.recent-searches {
+
+    background: #0f172a;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    height: fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+.search-item {
+
+    padding: 14px;
+
+    margin-bottom: 12px;
+
+    background: #101b3b;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.search-item:hover {
+
+    transform:
+        translateY(-2px);
+
+    background: #1b2d61;
+
+}
+.search-song {
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: white;
+
+}
+
+.search-artist {
+
+    margin-top: 4px;
+
+    font-size: 13px;
+
+    color: #9ca3af;
+
+}
+
+.song-cover {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.preview-btn {
+
+    background: #2563eb;
+    color: white;
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 10px;
+
+    margin-top: 12px;
+
+    cursor: pointer;
+
+}
+
+
+.recent-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+#clearSearchesBtn {
+
+    background: transparent;
+    border: none;
+
+    color: #ff6b6b;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+} 
+
+.preview-btn:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+#spotifyBtn {
+
+    margin-left: 10px;
+
+}
+#spotifyBtn i {
+
+    transform: scale(1.6);
+
+    display: inline-block;
+
+    color: white;
+
+    margin-right: 8px;
+
+}
+.track-duration {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    margin-top: 8px;
+
+    font-size: 0.9rem;
+
+    color: #9ca3af;
+
+}
+
+.track-duration i {
+
+    font-size: 0.85rem;
+
+}
+
