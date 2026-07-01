@@ -1,12 +1,11 @@
 /* ABOUT PAGE */
-
 .about-page {
 
     min-height: 100vh;
 
     padding: 120px 0 80px;
 
-    color: white;
+    color: var(--text);
 }
 
 .about-title {
@@ -28,7 +27,7 @@
 
     margin: 0 auto 60px;
 
-    color: #b9bfd0;
+    color: var(--subtext);
 
     font-size: 1.15rem;
 
@@ -84,7 +83,7 @@
 
 .about-card p {
 
-    color: #d0d6e3;
+    color: var(--subtext);
 
     line-height: 1.9;
 }
@@ -98,7 +97,7 @@
 
     margin-bottom: 12px;
 
-    color: #d0d6e3;
+    color: var(--subtext);
 }
 
 .about-card hr {
@@ -138,3 +137,4 @@
     }
 
 }
+

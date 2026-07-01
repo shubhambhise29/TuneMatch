@@ -1,3 +1,4 @@
+
 :root {
 
     --bg: #050816;
@@ -15,22 +16,6 @@
     --accent: #3b82f6;
 }
 
-body.light-mode {
-
-    --bg: #f4f7fb;
-
-    --surface: #ffffff;
-
-    --card: rgba(255, 255, 255, .95);
-
-    --text: #111827;
-
-    --subtext: #4b5563;
-
-    --input: #ffffff;
-
-    --accent: #2563eb;
-}
 
 * {
     margin: 0;
@@ -91,15 +76,58 @@ body {
     min-height: 72px;
 }
 
-.navbar-brand {
+.navbar-brand{
 
-    font-size: 1.6rem;
+    display:flex;
 
-    font-weight: 700;
+    align-items:center;
 
-    color: #fff;
+    gap:12px;
 
-    z-index: 2;
+    font-size:1.65rem;
+
+    font-weight:700;
+
+    color:var(--text) !important;
+
+    text-decoration:none;
+
+    transition:color .3s ease;
+}
+
+.navbar-brand span{
+
+    color:var(--text);
+
+    transition:color .3s ease;
+}
+
+.navbar-brand i{
+
+    color:var(--accent);
+
+    font-size:1.8rem;
+
+    transition:transform .35s ease;
+}
+
+/* Hover Effect */
+
+.navbar-brand:hover{
+
+    color:var(--text) !important;
+
+    text-decoration:none;
+}
+
+.navbar-brand:hover span{
+
+    color:var(--text);
+}
+
+.navbar-brand:hover i{
+
+    transform:translateY(-3px) rotate(-12deg) scale(1.12);
 }
 
 /* PERFECT CENTER */
@@ -501,49 +529,6 @@ body {
     animation: spinRecord 25s linear infinite;
 }
 
-.theme-toggle {
-
-    margin-left: auto;
-
-    z-index: 100;
-}
-
-.theme-btn {
-
-    width: 46px;
-    height: 46px;
-
-    border: none;
-
-    border-radius: 50%;
-
-    background: rgba(255, 255, 255, .08);
-
-    color: #fff;
-
-    font-size: 20px;
-
-    cursor: pointer;
-
-    transition: .3s ease;
-
-    backdrop-filter: blur(10px);
-
-    display: flex;
-
-    justify-content: center;
-
-    align-items: center;
-}
-
-.theme-btn:hover {
-
-    transform: translateY(-2px);
-
-    background: #3b82f6;
-
-    box-shadow: 0 0 18px rgba(59, 130, 246, .45);
-}
 
 @keyframes spinRecord {
 
@@ -581,3 +566,6 @@ body {
         text-align: center;
     }
 }
+
+
+
