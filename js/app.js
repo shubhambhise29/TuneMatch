@@ -1,7 +1,8 @@
 const searchBtn = document.getElementById("searchBtn");
 
-searchBtn.addEventListener("click", () => {
+searchBtn.addEventListener("click", onSearch);
 
+function onSearch() {
     const spotifyUrl = document.getElementById("spotifyLink").value;
 
     const trackId = extractTrackId(spotifyUrl);
@@ -12,7 +13,5 @@ searchBtn.addEventListener("click", () => {
     }
 
     localStorage.setItem("trackId", trackId);
-
     window.location.href = "loading.html";
-
-});
+}
