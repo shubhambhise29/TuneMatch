@@ -1,8 +1,22 @@
-const particlesContainer = document.querySelector(".particles");
+const particlesContainer =
+    document.querySelector(".particles");
 
-const PARTICLE_COUNT = 50;
+const PARTICLE_COUNT = 100;
 
 for (let i = 0; i < PARTICLE_COUNT; i++) {
-    const particle = document.createElement("span");
-    particlesContainer.appendChild(particle);
+
+    const particle =
+        document.createElement("span");
+
+    // Random horizontal position
+    particle.style.left =
+        `${Math.random() * 100}%`;
+
+    // Random starting delay
+    particle.style.animationDelay =
+        `${Math.random() * 18}s`;
+
+    particlesContainer.appendChild(
+        particle
+    );
 }
